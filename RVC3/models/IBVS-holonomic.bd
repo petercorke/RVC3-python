@@ -454,7 +454,7 @@
                 ],
                 [
                     "depthest",
-                    true
+                    false
                 ],
                 [
                     "blockargs",
