@@ -22,8 +22,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      # ffmpeg writes the animations, graphviz renders the block diagrams
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz
+
       - name: Install package
         run: pip install -e ".[dev]"
+
+      # optional packages the notebooks and rvctool --test exercise. They are
+      # installed here rather than in pyproject.toml: the RTB collision extra
+      # (coal) does not install on Windows, and torch is large
+      - name: Install optional packages
+        run: |
+          pip install coal open3d
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 
       - name: Run full suite (notebooks + examples)
         env:
