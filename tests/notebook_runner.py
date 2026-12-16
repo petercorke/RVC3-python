@@ -130,6 +130,13 @@ def run_notebook(path: Path, skiplist: list[dict[str, str]], timeout: int) -> No
         if cell.cell_type != "code":
             continue
         src = cell_source(cell)
+        # The notebooks start with %matplotlib widget (ipympl). Under it every
+        # figure update is rendered and sent to the kernel's front end, which makes
+        # animated cells (chap8 RRMC2: 500 arm redraws) take minutes on a CI
+        # runner against about a second with the plain Agg backend.
+        if "%matplotlib widget" in src:
+            src = src.replace("%matplotlib widget", "%matplotlib agg")
+            cell["source"] = src
         for entry in skiplist:
             if entry["match"] in src:
                 skip_reason_by_index[idx] = entry["reason"]
