@@ -22,13 +22,30 @@ jobs:
         with:
           python-version: "3.12"
 
+      # ffmpeg writes the animations, graphviz renders the block diagrams,
+      # tesseract is the OCR engine behind pytesseract in chap12, xvfb gives
+      # the OpenCV windows in chap11 a (virtual) display, else Qt aborts the kernel
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz tesseract-ocr xvfb
+
       - name: Install package
         run: pip install -e ".[dev]"
+
+      # optional packages the notebooks and rvctool --test exercise. They are
+      # installed here rather than in pyproject.toml: the RTB collision extra
+      # (coal) does not install on Windows, and torch is large
+      - name: Install optional packages
+        run: |
+          pip install coal open3d pytesseract
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          # the two ~116MB bridge image sequences used by chap14 are too big
+          # for PyPI, so mvtb-data fetches them on request
+          python -m mvtbdata.mvtb_load_image_data
 
       - name: Run full suite (notebooks + examples)
         env:
           MPLBACKEND: Agg
-        run: pytest --runall
+        run: xvfb-run -a pytest --runall
 
       - name: Upload notebook test report
         if: always()
