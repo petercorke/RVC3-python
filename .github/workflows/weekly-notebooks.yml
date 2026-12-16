@@ -23,9 +23,10 @@ jobs:
           python-version: "3.12"
 
       # ffmpeg writes the animations, graphviz renders the block diagrams,
-      # tesseract is the OCR engine behind pytesseract in chap12
+      # tesseract is the OCR engine behind pytesseract in chap12, xvfb gives
+      # the OpenCV windows in chap11 a (virtual) display, else Qt aborts the kernel
       - name: Install system packages
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz tesseract-ocr
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz tesseract-ocr xvfb
 
       - name: Install package
         run: pip install -e ".[dev]"
@@ -44,7 +45,7 @@ jobs:
       - name: Run full suite (notebooks + examples)
         env:
           MPLBACKEND: Agg
-        run: pytest --runall
+        run: xvfb-run -a pytest --runall
 
       - name: Upload notebook test report
         if: always()
