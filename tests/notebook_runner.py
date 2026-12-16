@@ -133,9 +133,20 @@ def run_notebook(path: Path, skiplist: list[dict[str, str]], timeout: int) -> No
         # The notebooks start with %matplotlib widget (ipympl). Under it every
         # figure update is rendered and sent to the kernel's front end, which makes
         # animated cells (chap8 RRMC2: 500 arm redraws) take minutes on a CI
-        # runner against about a second with the plain Agg backend.
+        # runner against about a second with a non-interactive backend. Use inline,
+        # not plain agg: inline closes the figures after every cell, as the widget
+        # backend effectively does, whereas agg keeps one current figure for the
+        # whole notebook (app.ipynb then draws a histogram into an earlier 3D axes).
+        # plt.pause() sleeps in real time even without a display, so make it a no-op
+        # (tests/run_example.py does the same for the example scripts). Likewise
+        # webbrowser.open, which RTB's robot.showgraph() uses to pop up a PDF.
         if "%matplotlib widget" in src:
-            src = src.replace("%matplotlib widget", "%matplotlib agg")
+            src = src.replace(
+                "%matplotlib widget",
+                "%matplotlib inline\n"
+                "import matplotlib.pyplot as _plt; _plt.pause = lambda *a, **k: None\n"
+                "import webbrowser as _wb; _wb.open = lambda *a, **k: True",
+            )
             cell["source"] = src
         for entry in skiplist:
             if entry["match"] in src:
