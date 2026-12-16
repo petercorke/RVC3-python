@@ -20,6 +20,8 @@ chap11.ipynb:
     reason: "no physical webcam available in this environment"
   - match: "world.grab("
     reason: "Google Maps Static API call, needs a key/quota"
+  - match: "next(porjus).disp()"
+    reason: "WebCam reads the Porjus camera through OpenCV's bundled ffmpeg, which fails TLS certificate verification (certificate verify failed) on Linux runners; the camera itself is up and the cell works on macOS (checked on a GitHub runner 2026-12-16, http and https alike)"
 
 chap7.ipynb:
   # These four all use the "swift" backend (directly, or as the default
