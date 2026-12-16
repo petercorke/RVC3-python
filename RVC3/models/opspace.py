@@ -78,7 +78,7 @@ def ft_sensor_func(x):
     if z <= surface:
         f = stiffness * (z - surface)
     else:
-        f = 0
+        f = 0.0
 
     return np.r_[0, 0, f, 0, 0, 0]
 

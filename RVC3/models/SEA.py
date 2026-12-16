@@ -20,7 +20,7 @@ def SEA(obstacle_pos=0.8, block=False, graphics=False):
     LQR = np.c_[169.9563, 62.9010, -19.9563, 71.1092].T
     print(LQR)
     Ks = 5
-    force_lim = 2
+    force_lim = 2.0
 
     # define the blocks
     step = bd.STEP(1)
