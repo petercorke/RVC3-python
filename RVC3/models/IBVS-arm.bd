@@ -561,7 +561,7 @@
                 ],
                 [
                     "depthest",
-                    true
+                    false
                 ]
             ]
         },

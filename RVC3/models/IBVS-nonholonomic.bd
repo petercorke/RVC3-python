@@ -1096,7 +1096,7 @@
                 ],
                 [
                     "frame",
-                    "camera"
+                    "='camera'"
                 ],
                 [
                     "method",
