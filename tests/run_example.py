@@ -47,7 +47,27 @@ def main() -> int:
 
     plt.pause = lambda *args, **kwargs: None
 
+    # pyvista's plotter.show() opens a window and blocks until it is closed;
+    # render off screen instead (a no-op if pyvista is not installed)
+    try:
+        import pyvista as pv
+
+        pv.OFF_SCREEN = True
+    except ImportError:
+        pass
+
     sys.argv[0] = str(args.script)  # rvcprint names its output from sys.argv[0]
+
+    # pvplus.save() writes its PNG next to the script, which would overwrite the
+    # tracked images in the repository; write it to the working directory instead
+    try:
+        from RVC3.tools import pvplus
+
+        pvplus.outfile = lambda format="png": str(
+            Path.cwd() / (args.script.stem + "." + format)
+        )
+    except ImportError:
+        pass
 
     config = load_config().get(args.script.name, {})
     source = args.script.read_text()
