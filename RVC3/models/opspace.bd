@@ -1144,20 +1144,8 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
-                ],
-                [
-                    "blockargs",
-                    null
                 ],
                 [
                     "blockargs",
@@ -1212,20 +1200,8 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
-                ],
-                [
-                    "blockargs",
-                    null
                 ],
                 [
                     "blockargs",

@@ -470,7 +470,7 @@
             "parameters": [
                 [
                     "file name",
-                    "ibvs-arm-main.py"
+                    "IBVS-arm-main.py"
                 ]
             ]
         },
@@ -703,7 +703,7 @@
         },
         {
             "id": 140217731374480,
-            "block_type": "DINTEGRATOR",
+            "block_type": "INTEGRATOR_S",
             "title": "velocity loop",
             "pos_x": 160.0,
             "pos_y": 660.0,

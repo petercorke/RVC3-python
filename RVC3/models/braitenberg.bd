@@ -43,7 +43,7 @@
             ],
             "parameters": [
                 [
-                    "l",
+                    "L",
                     1
                 ],
                 [
@@ -57,10 +57,6 @@
                 [
                     "steer_max",
                     "math.pi*0.45"
-                ],
-                [
-                    "x0",
-                    null
                 ],
                 [
                     "blockargs",
@@ -416,14 +412,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -476,14 +464,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -520,10 +500,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -533,10 +509,6 @@
                 [
                     "square",
                     true
-                ],
-                [
-                    "init",
-                    null
                 ],
                 [
                     "scale",

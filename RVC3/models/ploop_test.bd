@@ -72,14 +72,6 @@
                 [
                     "blockargs",
                     null
-                ],
-                [
-                    "inport labels",
-                    null
-                ],
-                [
-                    "outport labels",
-                    null
                 ]
             ]
         },

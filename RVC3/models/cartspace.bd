@@ -126,12 +126,7 @@
                     "socket_type": 2
                 }
             ],
-            "parameters": [
-                [
-                    "T",
-                    null
-                ]
-            ]
+            "parameters": []
         },
         {
             "id": 140304359599072,
@@ -213,10 +208,6 @@
                 ],
                 [
                     "T",
-                    null
-                ],
-                [
-                    "lspb",
                     null
                 ]
             ]

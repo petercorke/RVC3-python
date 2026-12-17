@@ -85,14 +85,6 @@
                 [
                     "blockargs",
                     null
-                ],
-                [
-                    "inport labels",
-                    null
-                ],
-                [
-                    "outport labels",
-                    null
                 ]
             ]
         },
@@ -325,14 +317,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -375,14 +359,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",

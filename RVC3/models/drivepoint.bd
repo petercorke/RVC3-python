@@ -59,10 +59,6 @@
                     1
                 ],
                 [
-                    "x0",
-                    null
-                ],
-                [
                     "blockargs",
                     null
                 ]
@@ -101,14 +97,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",
@@ -161,14 +149,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",
@@ -666,10 +646,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -679,10 +655,6 @@
                 [
                     "square",
                     true
-                ],
-                [
-                    "init",
-                    null
                 ],
                 [
                     "scale",

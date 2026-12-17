@@ -59,10 +59,6 @@
                     1
                 ],
                 [
-                    "x0",
-                    null
-                ],
-                [
                     "blockargs",
                     null
                 ]
@@ -745,10 +741,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -758,10 +750,6 @@
                 [
                     "square",
                     true
-                ],
-                [
-                    "init",
-                    null
                 ],
                 [
                     "scale",

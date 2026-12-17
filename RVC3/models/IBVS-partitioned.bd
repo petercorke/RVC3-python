@@ -257,7 +257,7 @@
         },
         {
             "id": 140721900607424,
-            "block_type": "DPOSEINTEGRATOR",
+            "block_type": "POSEINTEGRATOR_S",
             "title": "Camera pose",
             "pos_x": -220.0,
             "pos_y": 100.0,
@@ -423,14 +423,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",

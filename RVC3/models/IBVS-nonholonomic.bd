@@ -1002,10 +1002,6 @@
                 [
                     "blockargs",
                     null
-                ],
-                [
-                    "blockargs",
-                    null
                 ]
             ]
         },
@@ -1164,10 +1160,6 @@
                 [
                     "fargs",
                     []
-                ],
-                [
-                    "blockargs",
-                    null
                 ],
                 [
                     "blockargs",
@@ -1365,7 +1357,7 @@
             "parameters": [
                 [
                     "file name",
-                    "ibvs-nonholonomic-main.py"
+                    "IBVS-nonholonomic-main.py"
                 ]
             ]
         },

@@ -81,14 +81,6 @@
                 [
                     "nout",
                     4
-                ],
-                [
-                    "inport labels",
-                    null
-                ],
-                [
-                    "outport labels",
-                    null
                 ]
             ]
         },
@@ -131,10 +123,6 @@
                 [
                     "nout",
                     3
-                ],
-                [
-                    "outport labels",
-                    null
                 ]
             ]
         },
@@ -170,10 +158,6 @@
                 [
                     "nin",
                     2
-                ],
-                [
-                    "inport labels",
-                    null
                 ]
             ]
         },

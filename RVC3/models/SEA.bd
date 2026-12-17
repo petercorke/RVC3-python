@@ -718,10 +718,6 @@
                 [
                     "blockargs",
                     null
-                ],
-                [
-                    "blockargs",
-                    null
                 ]
             ]
         },
@@ -899,10 +895,6 @@
                     null
                 ],
                 [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -959,10 +951,6 @@
                 [
                     "labels",
                     null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "watch",

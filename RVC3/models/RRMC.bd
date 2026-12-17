@@ -229,7 +229,7 @@
         },
         {
             "id": 140248849985744,
-            "block_type": "DINTEGRATOR",
+            "block_type": "INTEGRATOR_S",
             "title": "Dintegrator Block",
             "pos_x": 120.0,
             "pos_y": -100.0,
