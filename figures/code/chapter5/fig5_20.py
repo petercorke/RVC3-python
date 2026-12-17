@@ -25,8 +25,8 @@ prm.plan(npoints=300)  # second plan
 path = prm.query(places.br3, places.kitchen)
 print(prm)
 
-striped_line = (dict(color='k', linewidth=3, zorder=21),
-    dict(color='yellow', linewidth=2, dashes=(4,4), zorder=21))
+striped_line = (dict(color='k', linewidth=3),
+    dict(color='yellow', linewidth=2, dashes=(4,4)))
 prm.plot(path, edge_style=dict(alpha=0.1), vertex_style=dict(alpha=0.1), path_style=striped_line)
 
 
