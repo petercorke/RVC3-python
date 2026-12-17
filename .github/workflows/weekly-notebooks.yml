@@ -36,7 +36,7 @@ jobs:
       # (coal) does not install on Windows, and torch is large
       - name: Install optional packages
         run: |
-          pip install coal open3d pytesseract
+          pip install coal open3d pytesseract pyvista vtk
           pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           # the two ~116MB bridge image sequences used by chap14 are too big
           # for PyPI, so mvtb-data fetches them on request
