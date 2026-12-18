@@ -51,16 +51,12 @@
                     1.0
                 ],
                 [
-                    "vlim",
+                    "speed_max",
                     1.0
                 ],
                 [
-                    "slim",
+                    "steer_max",
                     1.0
-                ],
-                [
-                    "x0",
-                    null
                 ],
                 [
                     "blockargs",
@@ -101,14 +97,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",
@@ -161,14 +149,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
                 ],
                 [
                     "labels",
@@ -613,10 +593,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -628,11 +604,7 @@
                     true
                 ],
                 [
-                    "init",
-                    null
-                ],
-                [
-                    "scale",
+                    "limits",
                     "auto"
                 ],
                 [

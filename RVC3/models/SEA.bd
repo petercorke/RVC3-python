@@ -712,12 +712,8 @@
                     false
                 ],
                 [
-                    "args",
+                    "fargs",
                     []
-                ],
-                [
-                    "blockargs",
-                    null
                 ],
                 [
                     "blockargs",
@@ -895,14 +891,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -957,14 +945,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -990,7 +970,7 @@
             "parameters": [
                 [
                     "file name",
-                    null
+                    "SEA-main.py"
                 ]
             ]
         }

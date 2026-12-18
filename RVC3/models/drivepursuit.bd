@@ -107,14 +107,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
-                    true
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -573,10 +565,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -588,11 +576,7 @@
                     true
                 ],
                 [
-                    "init",
-                    null
-                ],
-                [
-                    "scale",
+                    "limits",
                     "auto"
                 ],
                 [

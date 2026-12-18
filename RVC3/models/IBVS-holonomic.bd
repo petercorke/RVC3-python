@@ -363,7 +363,7 @@
             "parameters": [
                 [
                     "file name",
-                    "ibvs-holonomic-main.py"
+                    "IBVS-holonomic-main.py"
                 ]
             ]
         },
@@ -464,7 +464,7 @@
         },
         {
             "id": 140217731374480,
-            "block_type": "DINTEGRATOR",
+            "block_type": "INTEGRATOR_S",
             "title": "velocity loop",
             "pos_x": 620.0,
             "pos_y": 560.0,
@@ -506,10 +506,6 @@
                 ],
                 [
                     "max",
-                    null
-                ],
-                [
-                    "blockargs",
                     null
                 ],
                 [
@@ -615,10 +611,6 @@
                 [
                     "fargs",
                     []
-                ],
-                [
-                    "blockargs",
-                    null
                 ],
                 [
                     "blockargs",
@@ -885,10 +877,6 @@
                     "=VehicleMarker(marker='o', markerfacecolor='w')"
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -900,11 +888,11 @@
                     true
                 ],
                 [
-                    "init",
+                    "init_func",
                     "=world_init"
                 ],
                 [
-                    "scale",
+                    "limits",
                     [
                         -10,
                         10

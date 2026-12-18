@@ -560,10 +560,6 @@
                 [
                     "blockargs",
                     null
-                ],
-                [
-                    "blockargs",
-                    null
                 ]
             ]
         },
@@ -658,7 +654,7 @@
             "parameters": [
                 [
                     "file name",
-                    "=feedforward-main.py"
+                    "feedforward-main.py"
                 ]
             ]
         },

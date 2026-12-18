@@ -15,7 +15,7 @@ m1 = 0.5
 m2 = 1
 LQR = np.c_[169.9563, 62.9010, -19.9563, 71.1092].T
 Ks = 5
-force_lim = 2
+force_lim = 2.0
 
 model = Path(__file__).parent / "SEA.bd"
 

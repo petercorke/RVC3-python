@@ -105,19 +105,15 @@
             ],
             "parameters": [
                 [
-                    "x0",
-                    "None"
-                ],
-                [
                     "L",
                     1.0
                 ],
                 [
-                    "vlim",
+                    "speed_max",
                     1.0
                 ],
                 [
-                    "slim",
+                    "steer_max",
                     1.0
                 ],
                 [
@@ -153,10 +149,6 @@
                     null
                 ],
                 [
-                    "path",
-                    null
-                ],
-                [
                     "labels",
                     [
                         "X",
@@ -168,12 +160,8 @@
                     false
                 ],
                 [
-                    "scale",
+                    "limits",
                     [0, 10, -5, 5]
-                ],
-                [
-                    "init",
-                    null
                 ]
             ]
         }
