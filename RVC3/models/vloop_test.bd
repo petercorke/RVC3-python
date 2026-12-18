@@ -72,7 +72,7 @@
             "parameters": [
                 [
                     "subsys",
-                    null
+                    "vloop.bd"
                 ],
                 [
                     "nin",
@@ -120,11 +120,11 @@
             "parameters": [
                 [
                     "x",
-                    null
+                    [0, 0.1, 0.3, 0.4, 0.6, 1]
                 ],
                 [
                     "y",
-                    null
+                    [0, 0, 50, 50, 0, 0]
                 ],
                 [
                     "xy",
@@ -194,14 +194,6 @@
                 ],
                 [
                     "grid",
-                    "true"
-                ],
-                [
-                    "labels",
-                    null
-                ],
-                [
-                    "grid",
                     true
                 ],
                 [
@@ -247,14 +239,6 @@
                 [
                     "scale",
                     "auto"
-                ],
-                [
-                    "labels",
-                    "none"
-                ],
-                [
-                    "grid",
-                    "true"
                 ],
                 [
                     "labels",

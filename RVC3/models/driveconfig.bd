@@ -51,11 +51,11 @@
                     1
                 ],
                 [
-                    "vlim",
+                    "speed_max",
                     1
                 ],
                 [
-                    "slim",
+                    "steer_max",
                     1
                 ],
                 [
@@ -752,7 +752,7 @@
                     true
                 ],
                 [
-                    "scale",
+                    "limits",
                     "auto"
                 ],
                 [

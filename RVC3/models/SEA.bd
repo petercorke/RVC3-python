@@ -712,7 +712,7 @@
                     false
                 ],
                 [
-                    "args",
+                    "fargs",
                     []
                 ],
                 [
@@ -891,10 +891,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -949,10 +945,6 @@
                     true
                 ],
                 [
-                    "labels",
-                    null
-                ],
-                [
                     "watch",
                     false
                 ],
@@ -978,7 +970,7 @@
             "parameters": [
                 [
                     "file name",
-                    null
+                    "SEA-main.py"
                 ]
             ]
         }

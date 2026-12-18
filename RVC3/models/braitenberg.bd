@@ -511,7 +511,7 @@
                     true
                 ],
                 [
-                    "scale",
+                    "limits",
                     "auto"
                 ],
                 [

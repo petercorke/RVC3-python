@@ -637,7 +637,7 @@
             "parameters": [
                 [
                     "func",
-                    "=lambda theta: SO2(theta).inv()"
+                    "=lambda theta: SO2(theta).inv().A"
                 ],
                 [
                     "nin",
@@ -898,15 +898,11 @@
                     "=quadrotor"
                 ],
                 [
-                    "nrotors",
-                    4
-                ],
-                [
-                    "maxw",
+                    "wmax",
                     1000
                 ],
                 [
-                    "minw",
+                    "wmin",
                     5
                 ],
                 [

@@ -43,19 +43,15 @@
             ],
             "parameters": [
                 [
-                    "x0",
-                    "None"
-                ],
-                [
                     "L",
                     1
                 ],
                 [
-                    "vlim",
+                    "speed_max",
                     1
                 ],
                 [
-                    "slim",
+                    "steer_max",
                     1
                 ],
                 [
@@ -714,7 +710,7 @@
                     null
                 ],
                 [
-                    "path",
+                    "path_style",
                     "r"
                 ],
                 [
@@ -729,11 +725,11 @@
                     true
                 ],
                 [
-                    "init",
+                    "init_func",
                     "=world_init"
                 ],
                 [
-                    "scale",
+                    "limits",
                     [
                         0,
                         15

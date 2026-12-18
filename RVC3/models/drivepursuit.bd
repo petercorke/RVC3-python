@@ -576,7 +576,7 @@
                     true
                 ],
                 [
-                    "scale",
+                    "limits",
                     "auto"
                 ],
                 [

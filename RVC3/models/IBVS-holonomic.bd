@@ -888,11 +888,11 @@
                     true
                 ],
                 [
-                    "init",
+                    "init_func",
                     "=world_init"
                 ],
                 [
-                    "scale",
+                    "limits",
                     [
                         -10,
                         10

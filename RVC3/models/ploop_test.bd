@@ -59,7 +59,7 @@
             "parameters": [
                 [
                     "subsys",
-                    null
+                    "ploop.bd"
                 ],
                 [
                     "nin",
@@ -77,7 +77,7 @@
         },
         {
             "id": 140271799528224,
-            "block_type": "LSPB",
+            "block_type": "TRAPEZOIDAL",
             "title": "trapezoidal trajectory",
             "pos_x": -400.0,
             "pos_y": -100.0,
