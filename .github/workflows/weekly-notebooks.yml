@@ -26,7 +26,7 @@ jobs:
       # tesseract is the OCR engine behind pytesseract in chap12, xvfb gives
       # the OpenCV windows in chap11 a (virtual) display, else Qt aborts the kernel
       - name: Install system packages
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz tesseract-ocr xvfb
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg graphviz tesseract-ocr xvfb libegl1 libgl1
 
       - name: Install package
         run: pip install -e ".[dev]"
