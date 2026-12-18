@@ -19,6 +19,9 @@ chapter11/box_signeddistance.py:
 chapter11/fig11_4.py:
   reason: the Porjus webcam image (uk.jokkmokk.jp) fails TLS certificate verification in OpenCV's bundled ffmpeg on Linux, http and https alike (checked on a GitHub runner 2026-12-16); it works on macOS
   skip: true
+chapter11/fig11_5.py:
+  reason: fetches a Google static map, which now answers HTTP 403 without an API key
+  skip: true
 chapter12/fig12_11.py:
   reason: fails headless (API drift, old script or missing optional package)
   skip: true
