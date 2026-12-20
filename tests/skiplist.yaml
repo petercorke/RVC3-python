@@ -24,6 +24,12 @@ chap11.ipynb:
     reason: "WebCam reads the Porjus camera through OpenCV's bundled ffmpeg, which fails TLS certificate verification (certificate verify failed) on Linux runners; the camera itself is up and the cell works on macOS (checked on a GitHub runner 2026-12-16, http and https alike)"
 
 chap7.ipynb:
+  # The walking robot animation draws 4000 frames, each pushed to the notebook as
+  # an inline SVG. That only just fits in the 300 s cell timeout on a fast Mac and
+  # times out on a CI runner. The script itself is run, with the loop capped, by
+  # tests/test_examples.py.
+  - match: "%run -i $examples_dir/walking.py"
+    reason: "4000 inline SVG frames take over the 300 s cell timeout on a CI runner; the script is tested by test_examples.py"
   # These four all use the "swift" backend (directly, or as the default
   # backend for URDF-loaded robots) -- it opens a live browser-based 3D
   # visualizer over a websocket and blocks waiting for a real browser to
