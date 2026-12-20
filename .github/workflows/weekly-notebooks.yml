@@ -40,7 +40,34 @@ jobs:
           pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           # the two ~116MB bridge image sequences used by chap14 are too big
           # for PyPI, so mvtb-data fetches them on request
-          python -m mvtbdata.mvtb_load_image_data
+          #
+          # the server sometimes answers the runner with a tiny error page, and
+          # the downloader saves it without checking, which later shows up as
+          # BadZipFile in chap11 and chap14.  So check both files are real zips
+          # and retry, forcing a fresh download, up to 3 times.
+          cat > check_bridge_zips.py <<'PY'
+          import sys, zipfile
+          from machinevisiontoolbox.base import mvtb_path_to_datafile
+          bad = []
+          for name in ("bridge-l.zip", "bridge-r.zip"):
+              path = mvtb_path_to_datafile("images") / name
+              if not (path.is_file() and zipfile.is_zipfile(path)):
+                  size = path.stat().st_size if path.is_file() else "missing"
+                  bad.append(f"{name} ({size} bytes)")
+          if bad:
+              print("not a valid zip:", ", ".join(bad))
+              sys.exit(1)
+          print("bridge zips OK")
+          PY
+          for attempt in 1 2 3; do
+            python -m mvtbdata.mvtb_load_image_data --override
+            if python check_bridge_zips.py; then break; fi
+            if [ "$attempt" = 3 ]; then
+              echo "::error::bridge-l.zip / bridge-r.zip could not be downloaded from petercorke.com after 3 attempts"
+              exit 1
+            fi
+            sleep $((attempt * 30))
+          done
 
       - name: Run full suite (notebooks + examples)
         env:
